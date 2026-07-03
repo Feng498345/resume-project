@@ -1,0 +1,97 @@
+<h2>第一步：确定视觉风格方向</h2>
+<p class="subtitle">为你的暗色科技感简历网站选择一个视觉方向。每个方向都包含配色、氛围和动效策略。</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="deep-space" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background: linear-gradient(135deg, #0a0e17 0%, #0d1b2a 40%, #0a1628 100%); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; width: 300px; height: 300px; background: radial-gradient(circle, rgba(0,180,255,0.08) 0%, transparent 70%); border-radius: 50%; top: -80px; left: -60px;"></div>
+        <div style="position: absolute; width: 200px; height: 200px; background: radial-gradient(circle, rgba(0,200,255,0.05) 0%, transparent 70%); border-radius: 50%; bottom: -40px; right: -40px;"></div>
+        <div style="position: relative; text-align: center; z-index: 1;">
+          <div style="width: 40px; height: 3px; background: #00b4d8; margin: 0 auto 12px; border-radius: 2px;"></div>
+          <span style="color: #e0e0e0; font-size: 22px; font-weight: 700; letter-spacing: -0.5px;">Deep Space</span>
+          <div style="margin-top: 12px; display: flex; gap: 6px; justify-content: center;">
+            <div style="width: 16px; height: 16px; border-radius: 4px; background: #0a0e17; border: 1px solid #1a2a3a;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 4px; background: #00b4d8;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 4px; background: #0077b6;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 4px; background: #e0e0e0;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>深空星舰 · Deep Space</h3>
+      <p>极暗底色 + 冰蓝点缀。强调深邃的空间感和精确的几何分割。用粒子/星光动效增强科技感。适合追求沉稳、专业、有分量的气质。</p>
+      <div style="margin-top: 8px; font-size: 12px; color: #888; display: flex; gap: 12px;">
+        <span>🎨 #0a0e17 / #00b4d8</span>
+        <span>💫 粒子+星光</span>
+        <span>┃ 几何分割</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="cyber-blueprint" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background: linear-gradient(135deg, #080c14 0%, #0f1724 50%, #0a0f1a 100%); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; inset: 0; background-image: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(30,60,100,0.04) 2px, rgba(30,60,100,0.04) 4px), repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(30,60,100,0.04) 2px, rgba(30,60,100,0.04) 4px);"></div>
+        <div style="position: absolute; width: 200px; height: 1px; background: linear-gradient(90deg, transparent, rgba(64,128,255,0.15), transparent); top: 50%; left: 25%;"></div>
+        <div style="position: relative; text-align: center; z-index: 1;">
+          <div style="border: 1px solid rgba(64,128,255,0.3); padding: 8px 16px; display: inline-block; margin-bottom: 12px;">
+            <span style="color: #4080ff; font-size: 16px; font-weight: 600; letter-spacing: 2px;">BLUEPRINT</span>
+          </div>
+          <div style="display: flex; gap: 6px; justify-content: center; margin-top: 12px;">
+            <div style="width: 16px; height: 16px; border-radius: 2px; background: #080c14; border: 1px solid #1a2840;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 2px; background: #4080ff;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 2px; background: #64748b;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 2px; background: #f8fafc;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>赛博蓝图 · Cyber Blueprint</h3>
+      <p>深蓝灰底 + 电光蓝点缀 + 微网格线。建筑图纸般的精确感，但融入数字时代的冷峻气质。线性光效和微妙的扫描线动画。</p>
+      <div style="margin-top: 8px; font-size: 12px; color: #888; display: flex; gap: 12px;">
+        <span>🎨 #080c14 / #4080ff</span>
+        <span>📐 微网格+扫描线</span>
+        <span>▦ 结构主义</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="liquid-gradient" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background: linear-gradient(135deg, #090e14 0%, #0c1a1a 30%, #0a1418 60%, #0d1218 100%); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; width: 350px; height: 350px; background: radial-gradient(ellipse at 30% 20%, rgba(20,180,160,0.07) 0%, transparent 60%); border-radius: 60% 40% 55% 45%; top: -100px; right: -80px;"></div>
+        <div style="position: absolute; width: 250px; height: 250px; background: radial-gradient(ellipse at 70% 80%, rgba(80,200,180,0.05) 0%, transparent 60%); border-radius: 40% 60% 45% 55%; bottom: -60px; left: -40px;"></div>
+        <div style="position: relative; text-align: center; z-index: 1;">
+          <div style="width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, rgba(20,200,170,0.2), rgba(20,180,160,0.05)); border: 1px solid rgba(20,200,170,0.25); display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">
+            <div style="width: 8px; height: 8px; border-radius: 50%; background: #14c8aa;"></div>
+          </div>
+          <span style="color: #d8d8d8; font-size: 22px; font-weight: 700; letter-spacing: -0.5px;">Liquid Glass</span>
+          <div style="margin-top: 12px; display: flex; gap: 6px; justify-content: center;">
+            <div style="width: 16px; height: 16px; border-radius: 8px; background: #090e14; border: 1px solid #1a2828;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 8px; background: #14c8aa;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 8px; background: #0d9488;"></div>
+            <div style="width: 16px; height: 16px; border-radius: 8px; background: #d4d4d4;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>液态渐变 · Liquid Gradient</h3>
+      <p>深暗底色 + 青绿/翡翠点缀 + 流动有机形态。毛玻璃卡片、柔和的流体渐变背景。高级克制，有现代SaaS产品的精致感。</p>
+      <div style="margin-top: 8px; font-size: 12px; color: #888; display: flex; gap: 12px;">
+        <span>🎨 #090e14 / #14c8aa</span>
+        <span>🌀 流体渐变</span>
+        <span>◉ 毛玻璃卡片</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="section" style="margin-top: 16px;">
+  <p style="color: #888; font-size: 13px; text-align: center;">👆 点击喜欢的卡片选中，你的选择会记录到终端。我还准备了具体澄清问题在终端等你。</p>
+</div>
